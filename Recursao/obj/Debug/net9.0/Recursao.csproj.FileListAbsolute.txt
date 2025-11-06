@@ -1,0 +1,14 @@
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/obj/Debug/net9.0/Recursao.GeneratedMSBuildEditorConfig.editorconfig
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/obj/Debug/net9.0/Recursao.AssemblyInfoInputs.cache
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/obj/Debug/net9.0/Recursao.AssemblyInfo.cs
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/obj/Debug/net9.0/Recursao.csproj.CoreCompileInputs.cache
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/bin/Debug/net9.0/Recursao
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/bin/Debug/net9.0/Recursao.deps.json
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/bin/Debug/net9.0/Recursao.runtimeconfig.json
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/bin/Debug/net9.0/Recursao.dll
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/bin/Debug/net9.0/Recursao.pdb
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/obj/Debug/net9.0/Recursao.dll
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/obj/Debug/net9.0/refint/Recursao.dll
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/obj/Debug/net9.0/Recursao.pdb
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/obj/Debug/net9.0/Recursao.genruntimeconfig.cache
+/Users/marciaaguena/Library/Mobile Documents/com~apple~CloudDocs/Curso C#/Recursao/Recursao/obj/Debug/net9.0/ref/Recursao.dll
